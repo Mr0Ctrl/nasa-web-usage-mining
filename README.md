@@ -22,67 +22,6 @@ This project applies Web Usage Mining (WUM) techniques to analyze the NASA Kenne
 | Unique Sessions | 265,432 |
 | Clean Multi-Visit Sessions | 156,431 |
 
-## Project Structure
-
-```
-nasa-web-usage-mining/
-├── data/
-│   ├── raw/                          # Raw log files
-│   │   ├── NASA_access_log_Jul95/
-│   │   └── NASA_access_log_Aug95/
-│   └── processed/                    # Processed datasets
-│       └── nasa_access_logs_combined.csv
-├── notebooks/
-│   └── Phase1.ipynb                  # Preprocessing notebook
-├── src/                              # Source code (to be added)
-│   ├── preprocessing/
-│   │   ├── parser.py                 # Log parsing
-│   │   ├── cleaner.py                # Data cleaning
-│   │   └── sessionizer.py            # Session reconstruction
-│   ├── models/
-│   │   └── regression.py             # Regression analysis
-│   └── utils/
-│       └── helpers.py                # Helper functions
-├── outputs/
-│   ├── figures/                      # Generated figures
-│   └── tables/                       # Result tables
-├── reports/                          # PDF reports
-├── tests/                            # Unit tests
-├── requirements.txt                  # Python dependencies
-├── .gitignore                        # Git ignore rules
-├── LICENSE                           # MIT License
-└── README.md                         # Documentation
-```
-
-## Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/username/nasa-web-usage-mining.git
-cd nasa-web-usage-mining
-```
-
-### 2. Create Virtual Environment
-
-```bash
-python3 -m venv venv
-source venv/bin/activate  # Linux/Mac
-# venv\Scripts\activate   # Windows
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Launch Jupyter Notebook
-
-```bash
-jupyter notebook notebooks/Phase1.ipynb
-```
-
 ## Analysis Pipeline
 
 ### Phase 1: Preprocessing & Cleaning
